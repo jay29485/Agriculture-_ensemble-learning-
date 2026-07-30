@@ -1,0 +1,10 @@
+Sno No,Attribute,Description,Values/Range
+1,State,Name of the state where market is located,"Categorical (e.g., Andhra Pradesh)"
+2,District,District of the market,"Categorical (e.g., Chittor, Cuddapah)"
+3,Market,Name of the agricultural market,"Categorical (e.g., Chittoor, Cuddapah)"
+4,Commodity,Type of agricultural product,"Categorical (Gur/Jaggery, Mango, Groundnut, Turmeric)"
+5,Variety,Specific variety of the commodity,"Categorical (Neelam, Totapuri, Local, etc.)"
+6,Grade,Quality grade of the commodity,"Categorical (FAQ, Medium, etc.)"
+7,Min Price,Minimum price recorded in the market,Numeric (in ?)
+8,Max Price,Maximum price recorded in the market,Numeric (in ?)
+9,Modal Price,Most frequently occurring price in the market,Numeric (in ?)

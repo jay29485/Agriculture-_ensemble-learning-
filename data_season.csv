@@ -1,0 +1,13 @@
+Sno No,Attribute,Description,Values/Range
+1,Year,Year of crop production,"Integer (e.g., 2010–2025)"
+2,Region,"Geographical location of cultivation (e.g., Mangalore, Karnataka)",Categorical (region names)
+3,Crop Type,"Type of crop cultivated (e.g., Coconut, Rice, etc.)",Categorical
+4,Season,"Cropping season (e.g., Kharif, Rabi)",Categorical
+5,Rainfall,Amount of rainfall during crop growth,Numeric (mm)
+6,Temperature,Average temperature during crop growth,Numeric (°C)
+7,Humidity,Average humidity level during crop growth,Numeric (%)
+8,Soil Type,Type of soil used for cultivation,"Categorical (Sandy, Clay, Loamy, etc.)"
+9,Irrigation Method,Method used for irrigation,"Categorical (Drip, Sprinkler, Canal)"
+10,Area,Total cultivated area,Numeric (hectares/acres)
+11,Crop Yield,Total production output,Numeric (kg/tons)
+12,Market Price,Selling price of the crop,Numeric (? per unit)
